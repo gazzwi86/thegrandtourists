@@ -19,8 +19,7 @@ export const ABOUT_TEXT =
 export const SOCIAL = {
   twitter: 'https://twitter.com/grandtourists',
   instagram: 'https://instagram.com/grandtourists',
-  pinterest: 'https://pinterest.com/grandtourists',
-  flickr: 'https://www.flickr.com/photos/grandtourists'
+  pinterest: 'https://pinterest.com/grandtourists'
 }
 
 export const CATEGORIES: Record<string, string> = {
